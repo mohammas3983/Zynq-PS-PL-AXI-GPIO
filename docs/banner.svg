@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="1200" height="245">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="100%" stop-color="#102a43"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="245" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="245" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="5" rx="2" fill="url(#ac)"/>
+  <text x="58" y="72" fill="#f59e0b" font-family="Consolas, monospace" font-size="13" letter-spacing="2">ZYNQ-7000 SOC  •  PS-PL  •  AXI4-LITE</text>
+  <text x="58" y="122" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">Zynq-7000 PS–PL AXI GPIO Design</text>
+  <text x="58" y="160" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="19">ARM Cortex-A9 Processing System Connected to PL LEDs via AXI Interconnect</text>
+  <g transform="translate(58, 188)"><rect width="135" height="32" rx="16" fill="#0f2338" stroke="#f59e0b" stroke-width="1.2"/><text x="67" y="20" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12" font-weight="700">ARM PS7</text></g><g transform="translate(207, 188)"><rect width="135" height="32" rx="16" fill="#0f2338" stroke="#f59e0b" stroke-width="1.2"/><text x="67" y="20" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12" font-weight="700">AXI GPIO</text></g><g transform="translate(356, 188)"><rect width="142" height="32" rx="16" fill="#0f2338" stroke="#f59e0b" stroke-width="1.2"/><text x="71" y="20" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12" font-weight="700">100 MHz FCLK</text></g><g transform="translate(512, 188)"><rect width="135" height="32" rx="16" fill="#0f2338" stroke="#f59e0b" stroke-width="1.2"/><text x="67" y="20" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12" font-weight="700">led_pin.xdc</text></g>
+</svg>

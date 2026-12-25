@@ -1,19 +1,34 @@
 <div dir="rtl">
 
-# طراحی سخت‌افزاری ارتباط PS–PL با AXI GPIO روی Zynq-7000
+<div align="center">
+  <img src="docs/banner.svg" alt="Zynq-7000 PS–PL AXI GPIO Design" width="100%" />
+  <br/><br/>
+  [![License](https://img.shields.io/badge/License-MIT-6366F1?style=for-the-badge)](LICENSE)
+  <p><strong>فارسی</strong> | <a href="README.md">English Documentation</a></p>
+</div>
 
-[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+---
 
-**فارسی** | [English Version (`README.md`)](README.md)
+## معماری سیستم
 
-## معرفی
+```mermaid
+flowchart LR
+    PS7["Zynq PS7 (ARM)"] -- "AXI" --> IC["AXI Interconnect"]
+    IC --> GPIO["AXI GPIO"]
+    GPIO --> LED["PL LEDs (led_pin.xdc)"]
+```
 
-پروژه Zynq-7000 شامل اتصال پردازنده ARM (PS7) به LEDهای بخش PL از طریق AXI Interconnect و AXI GPIO به همراه قیدهای پین (`led_pin.xdc`).
+## فایل‌های کلیدی
+- `system_top.bd` و `system_top_bd.tcl`: بلوک دیزاین کامل PS–PL روی Zynq-7000
+- `system_top_wrapper.v`: رپر سطح بالای Verilog
+- `led_pin.xdc`: قید پایه‌های LED روی بخش PL
+- `ps7_init.tcl`: اسکریپت مقداردهی اولیه PS7
 
-**فناوری‌ها:** Zynq-7000, Vivado Block Design, AXI GPIO, XDC
 
-## نویسنده
+---
 
-**محمدصادق قاسمی** — دانشگاه صنعتی اصفهان | گیت‌هاب: [`@mohammas3983`](https://github.com/mohammas3983)
+<div align="center">
+  <strong>محمدصادق قاسمی</strong> — دانشگاه صنعتی اصفهان | گیت‌هاب: <a href="https://github.com/mohammas3983">@mohammas3983</a>
+</div>
 
 </div>
